@@ -12,7 +12,7 @@ abstract: External evaluations are becoming increasingly central to the governan
   auditors to accumulate evidence from a finite audit pool and stop once sufficient
   support for compliance or violation has been obtained. The framework is instantiated
   for decision-based Statistical Parity and Equal Opportunity audits, and extended
-  to score- and logit-based proxy audits when richer observables are available. Our
+  to score-based and logit-based proxy audits when richer observables are available. Our
   results show that both the fairness metric and the level of model access significantly
   affect audit efficiency, and that the benefits of richer output information are
   not uniform across auditing settings. In particular, richer outputs can substantially
@@ -54,6 +54,6 @@ issued:
 pdf: https://raw.githubusercontent.com/mlresearch/v350/main/assets/pitsiorlas26a/pitsiorlas26a.pdf
 extras:
 - label: Supplementary PDF
-  link: https://raw.githubusercontent.com/mlresearch/v350/main/assets/assets/pitsiorlas26a/pitsiorlas26a-supp.pdf
+  link: https://raw.githubusercontent.com/mlresearch/v350/main/assets/pitsiorlas26a/pitsiorlas26a-supp.pdf
 # Format based on Martin Fenner's citeproc: https://blog.front-matter.io/posts/citeproc-yaml-for-bibliographies/
 ---
