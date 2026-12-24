@@ -21,7 +21,7 @@ abstract: 'While fairness has become a central concern in research on algorithmi
   (3) stakeholder interviews, the project aims to inform evaluation approaches that
   integrate computational fairness audits with  user-centered assessments and guide
   the design of fairness-aware, human-centered algorithmic systems that support informed,
-  well- calibrated fairness judgments by those affected.'
+  well-calibrated fairness judgments by those affected.'
 section: Extended abstract
 layout: inproceedings
 series: Proceedings of Machine Learning Research
